@@ -1,0 +1,1 @@
+# Whole-genome-sequencing-reveals-rare-and-common-variant-associations-with-brain-imaging-phenotypes
